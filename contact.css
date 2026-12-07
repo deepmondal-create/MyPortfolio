@@ -1,0 +1,85 @@
+
+        *{
+            margin: 20px;
+            padding: 20px;
+        }   
+        nav{
+            display: flex;
+            justify-content: space-between;
+            margin: 10px;
+            align-items: center;
+            padding: 20px;
+            height: 100px;
+            background-color: #27b7f5;
+            border-radius: 20px;
+            font-family: 'Playwrite AU SA Guides', sans-serif;
+            font-size: 4rem;
+
+        }
+        body{
+            background-color: rgb(101, 206, 217);
+            color: rgb(14, 9, 9);
+            margin: 20px;
+            font-size: medium;
+            font-family: 'Playwrite AU SA Guides', sans-serif;
+        }
+        nav ul{
+            display: flex;
+            justify-content: centre;
+            content:icon;
+            margin-left: 30px;
+        }
+        nav ul li{
+            list-style: none;
+            margin: 20px 20px;
+            cursor: pointer;
+        }   
+
+        .contact-info{
+            display: flex;
+            justify-content:space-between;
+            font-size: 4rem;
+            margin: 20px;
+            padding: 20px;
+            text-align: justify;
+            content: center;
+            background-color: rgb(97, 224, 167);
+            border-radius: 20px;
+            color: rgb(0, 0, 0);
+            font-family: 'Playwrite AU SA Guides', sans-serif;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            margin-left: 20px;
+            margin-right: 20px;
+
+        }
+        .contact-methods ul{
+            display: flex;
+            justify-content:space-around;
+            font-size: 3rem;
+            margin: 20px;
+            padding: 20px;
+            content: center;
+            text-align: justify;
+            background-color: rgb(97, 224, 167);
+            border-radius: 20px;
+            color: rgb(0, 0, 0);
+            font-family: 'Playwrite AU SA Guides', sans-serif;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            margin-left: 20px;
+            margin-right: 20px;
+
+        }
+        .contact-methods ul a{
+            text-decoration: none;
+            color: rgb(0, 0, 0);
+            font-size: 3rem;
+        }
+        .contact-methods ul a:hover{
+            color: rgb(3, 109, 24);
+            text-decoration: underline;
+            font-size: 4rem;
+        }
+    
+        
